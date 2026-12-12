@@ -146,7 +146,7 @@ I believe the best way to learn technology is to experiment, build, break things
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"
+    src="https://raw.githubusercontent.com/mluxz/mluxz/output/github-contribution-grid-snake-dark.svg"
     alt="Contribution Snake Animation"
     width="100%"
   />
