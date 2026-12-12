@@ -1,25 +1,19 @@
 
-<!--
-  GITHUB PROFILE README
-  Color palette:
-  Dusty Pink: #E2C3C9
-  Muted Rose: #C995A2
-  Steel Blue: #5A7FA2
-  Deep Navy: #31405F
-  Silver: #BFC6CC
--->
+<!-- ================= HEADER ================= -->
 
-<h1 align="center">Hey, I'm Mehrnaz✨</h1>
+<div align="center">
 
-<h3 align="center">
-  Data Engineering Enthusiast | Distributed Systems | AI Explorer
-</h3>
+# Hey, I'm Mehrnaz ✨
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C995A2&center=true&vCenter=true&width=600&lines=Exploring+the+world+of+Data+Engineering;Learning+Distributed+Systems;Curious+about+Artificial+Intelligence;Building+knowledge+one+project+at+a+time" />
-</p>
+### Data Engineering Enthusiast | Distributed Systems | AI Explorer
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=C49AAE&center=true&vCenter=true&width=600&lines=Learning+Distributed+Systems;Exploring+Data+Engineering;Building+Data+Pipelines;Discovering+AI+Technologies" alt="Typing SVG" />
+
+</div>
 
 ---
+
+<!-- ================= ABOUT ME ================= -->
 
 ## ✨ About Me
 
@@ -38,25 +32,29 @@ I enjoy exploring how data moves, how large-scale systems work, and how differen
 
 ---
 
+<!-- ================= TECH STACK ================= -->
+
 ## 🛠️ Tech Stack
 
 ### 💻 Comfortable With
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" />
-  <img src="https://img.shields.io/badge/Apache%20Kafka-31405F?style=for-the-badge&logo=apachekafka&logoColor=BFC6CC" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,python" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
 </p>
 
 ### 🌱 Currently Exploring
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-5A7FA2?style=for-the-badge&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache%20Flink-C995A2?style=for-the-badge&logo=apacheflink&logoColor=white" />
-  <img src="https://img.shields.io/badge/ClickHouse-BFC6CC?style=for-the-badge&logo=clickhouse&logoColor=31405F" />
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" />
 </p>
 
 ---
+
+<!-- ================= AREAS OF INTEREST ================= -->
 
 ## 🧠 Areas of Interest
 
@@ -96,6 +94,7 @@ I enjoy exploring how data moves, how large-scale systems work, and how differen
 - Containerization
 - Kubernetes
 - Cloud-Native Systems
+- Automation
 
 </td>
 </tr>
@@ -103,10 +102,13 @@ I enjoy exploring how data moves, how large-scale systems work, and how differen
 
 ---
 
+<!-- ================= CURRENTLY LEARNING ================= -->
+
 ## 📚 Currently Learning
 
 | Technology | Focus |
 |:---|:---|
+| Apache Kafka | Event streaming |
 | Kubernetes | Container orchestration |
 | Apache Spark | Distributed data processing |
 | Apache Flink | Stream processing |
@@ -115,63 +117,98 @@ I enjoy exploring how data moves, how large-scale systems work, and how differen
 
 ---
 
-## 🎯 My Current Journey
+<!-- ================= FEATURED PROJECTS ================= -->
 
-I'm working towards understanding the modern data ecosystem, from event streaming and distributed processing to analytical databases and scalable infrastructure.
+## 🚀 Featured Projects
 
-My goal is to build strong foundations in Data Engineering while exploring how AI and data technologies intersect.
+### 🌫️ [Air Pollution Data Pipeline](https://github.com/mluxz/air-pollution-data-pipeline)
 
-I believe the best way to learn technology is to experiment, build, break things, and understand why they work.
+An end-to-end data engineering pipeline for generating, storing, analyzing, and visualizing air pollution data across different regions using Python and PostgreSQL.
+
+**Focus:** Data Pipelines · Python · PostgreSQL
+
+### 🔄 [POS Streaming](https://github.com/mluxz/POS_Streaming)
+
+A real-time retail invoice pipeline built with Kafka and Python (Quix Streams), processing invoice events and customer loyalty information.
+
+**Focus:** Apache Kafka · Stream Processing · Python
+
+### ⚙️ [GitHub Actions Exercise](https://github.com/mluxz/GA-1)
+
+A hands-on GitHub Actions project exploring scheduled workflows, Python automation, and cloud object storage.
+
+**Focus:** GitHub Actions · Automation · Python
 
 ---
+
+<!-- ================= CURRENT JOURNEY ================= -->
+
+## 🎯 My Current Journey
+
+I'm building my foundation in Data Engineering by exploring how modern data systems work together.
+
+Currently, I'm focusing on:
+
+- Understanding event-driven architectures with Kafka.
+- Exploring distributed processing with Spark and Flink.
+- Learning container orchestration with Kubernetes.
+- Discovering analytical databases through ClickHouse.
+- Exploring the intersection of AI and Data Engineering.
+
+My goal is to turn what I learn into practical projects and meaningful contributions.
+
+---
+
+<!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mluxz&show_icons=true&theme=rose_pine&hide_border=true&bg_color=1B1B2F&title_color=E2C3C9&icon_color=C995A2&text_color=BFC6CC" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mluxz&layout=compact&theme=rose_pine&hide_border=true&bg_color=1B1B2F&title_color=E2C3C9&text_color=BFC6CC" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mluxz&theme=rose-pine&hide_border=true&background=1B1B2F&ring=C995A2&fire=E2C3C9&currStreakLabel=BFC6CC" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mluxz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C49AAE&text_color=C9D1D9&icon_color=88C0D0&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mluxz&layout=compact&hide_border=true&bg_color=0D1117&title_color=C49AAE&text_color=C9D1D9" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=mluxz&theme=tokyonight&hide_border=true&background=0D1117&ring=C49AAE&fire=C49AAE&currStreakLabel=88C0D0" />
+
+</div>
 
 ---
+
+<!-- ================= CONTRIBUTION JOURNEY ================= -->
 
 ## 🐍 Contribution Journey
 
-<p align="center">
-  <i>Every contribution tells a story. Every commit is progress.</i>
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/mluxz/mluxz/output/github-contribution-grid-snake-dark.svg"
-    alt="Contribution Snake Animation"
-    width="100%"
-  />
-</p>
+*Every contribution tells a story. Every commit is progress.*
 
-<p align="center">
-  <sub>Building, learning, experimenting, and growing one commit at a time.</sub>
-</p>
+<img src="https://raw.githubusercontent.com/mluxz/mluxz/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
 
+*Building, learning, experimenting, and growing one commit at a time.*
+
+</div>
 
 ---
 
+<!-- ================= PHILOSOPHY ================= -->
+
 ## 🌙 A Little Philosophy
 
-<p align="center">
-  <i>"Stay curious. Keep exploring. Build things that matter."</i>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Learning-E2C3C9?style=flat-square&labelColor=31405F" />
-  <img src="https://img.shields.io/badge/Building-C995A2?style=flat-square&labelColor=31405F" />
-  <img src="https://img.shields.io/badge/Exploring-5A7FA2?style=flat-square&labelColor=31405F" />
-</p>
+*"Stay curious. Keep exploring. Build things that matter."*
 
-<p align="center">
-  <b>Thanks for visiting my profile! 💗</b>
-</p>
+<br/>
 
+<img src="https://img.shields.io/badge/Learning-DCC0C8?style=flat-square&labelColor=26324A&color=DCC0C8" />
+<img src="https://img.shields.io/badge/Building-C49AAE?style=flat-square&labelColor=26324A&color=C49AAE" />
+<img src="https://img.shields.io/badge/Exploring-88AFC4?style=flat-square&labelColor=26324A&color=88AFC4" />
+
+<br/><br/>
+
+**Thanks for visiting my profile! 💗**
+
+</div>
