@@ -9,7 +9,7 @@
   Silver: #BFC6CC
 -->
 
-<h1 align="center">Hey, I'm Mehrnaz 👋</h1>
+<h1 align="center">Hey, I'm Mehrnaz✨</h1>
 
 <h3 align="center">
   Data Engineering Enthusiast | Distributed Systems | AI Explorer
@@ -141,8 +141,21 @@ I believe the best way to learn technology is to experiment, build, break things
 ## 🐍 Contribution Journey
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mluxz/mluxz/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <i>Every contribution tells a story. Every commit is progress.</i>
 </p>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"
+    alt="Contribution Snake Animation"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <sub>Building, learning, experimenting, and growing one commit at a time.</sub>
+</p>
+
 
 ---
 
