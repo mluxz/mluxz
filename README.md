@@ -208,6 +208,8 @@ My goal is to turn what I learn into practical projects and meaningful contribut
 <img src="https://img.shields.io/badge/Exploring-88AFC4?style=flat-square&labelColor=26324A&color=88AFC4" />
 
 <br/><br/>
+Nothing comes to your mind for no reason. If a dream or goal lives in your mind, trust it and pursue it”
+
 
 **Thanks for visiting my profile! 💗**
 
